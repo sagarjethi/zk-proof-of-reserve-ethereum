@@ -1,0 +1,9 @@
+**/target
+**/.vscode
+.envtarget/
+Cargo.lock
+.env
+.env.local
+scripts/
+*.sh
+.DS_Store
